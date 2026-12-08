@@ -1,0 +1,5 @@
+# The mock model and the whole harness need only the Python standard library (3.10+).
+# Optional, only for the Anthropic backend:
+# anthropic>=0.40
+# Optional, for running the tests with pytest:
+# pytest
